@@ -1,5 +1,6 @@
 * [Home](https://github.com/hy39/BindingAnal/wiki)
-- [Background]
+ 
+  - [Basic flow](https://github.com/hy39/BindingAnal/wiki/File-Structure)
 
 * [CityU](https://github.com/hy39/BindingAnal/wiki/CityU)
 
