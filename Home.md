@@ -26,6 +26,7 @@ This diagram depicts the flow of generating phylogenetic trees from NY data set.
 We have collected 686 full-length influenza A/H3N2 HA sequences isolated between 1993 and 2005. Changes in net charge were
 estimated by summing the total number of positively charged amino acids minus the number of negatively charged amino acids. The reconstructed phylogenetic tree including inferred ancestral nodes were saved in the data source file [hm_h3n2_ny_dna_beast_1993.alltraits.nx.mcc.(time).trees](https://github.com/hy39/BindingAnal/tree/master/ParseTree/mat/Mparsetree/dat/ancestor_20130713/hm_h3n2_ny_dna_beast_1993.alltraits.nx.mcc.(time).trees).  
 
+
 **Branches**\
 Two branches are currently used: master and CityU. master branch contains the original codes to perform the above functions. CityU branch contains the codes to generate some new figures using few hundreds simulation results. 
 <br/>
