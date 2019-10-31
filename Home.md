@@ -1,10 +1,35 @@
-Welcome to the BindingAnal wiki!
-Two branches are currently used: master and CityU.
-master branch contains the original codes to perform:
-1) Netcharge vs Empirical binding
-2) Phylogenetic Tree Analysis using NY data set (from 1993-2006)
-3) Viral Phylogenies Analysis using model simulated data\\
-For information on the CityU branch, please visit its wiki page in sidebar.
+Welcome to the BindingAnal wiki! <br/>
+We have developed a package to analyze influenza receptor binding evolution in human population. Please read the Background first and then read the Basic flow.
 
-**Background**\
-This document describes the system design and program flow of the new project based on the previous project entitled critical analysis of binding avidity hypothesis. The previous project ends in April, 2013 with main figures generated for thesis work. Model simulation was performed by a new Antigenic_Drift package.  
+**Functions**\
+This document describes the system design and program flow in BindingAnal package to perform critical analysis of binding avidity hypothesis. The package aims to: <br/>
+1) compare netcharge with empirical receptor binding \
+2) perform phylogenetic tree Analysis using NY data set (from 1993-2006)\
+3) plot viral phylogenies and binding evolution using model simulated data \
+4) plot reproductive number changes phylogenies using model simulated data \
+<br/>
+The functions and the corresponding subfolders is described in Fig1. Model simulated data was performed by another [antigenic_drift](https://github.com/jameshay218/antigenic_drift/) package.  
+
+<p align="center">
+  <img src="images/general_functions.png" height="600">
+  *Fig1, general functions of this package.*
+</p>
+
+**Netcharge Comparison**\
+We first collected 74 mutants with experimental confirmed receptor binding achanges using the same RDE binding assay. All the receptor binding effect of single amino acid change was calculated as log (BAct(Mutant)/BAct(Wild Type). Among them, 53 mutants have single amino acid substitution comparing to the wild type PR8 strain. In the remaining set, 20 of which have double amino acid substitutions. We calculated the binding effect as the ratio of binding avidity between the strains with 2 subsitutions and with 1st substitution (wild type). Similaryly, for the mutant with 3 subsitutions (only 1 strain), the wild type was the strain with the first 2 subsitutions. We thus obtained the receptor binding effect of 74 single amino acid changes. These 74 mutants were stored in the data source file "validate_netcharge_74.xlsx".   
+
+**Phylogenetic Analysis**\
+This diagram depicts the flow of generating phylogenetic trees from NY data set. 
+<p align="left">
+  <img src="images/tree_flow.png" height="600">
+</p>
+We have collected 686 full-length influenza A/H3N2 HA sequences isolated between 1993 and 2005. Changes in net charge were
+estimated by summing the total number of positively charged amino acids minus the number of negatively charged amino acids. The reconstructed phylogenetic tree including inferred ancestral nodes were saved in the data source file "hm_h3n2_ny_dna_beast_1993.alltraits.nx.mcc.(time).trees".  
+
+**Branches**\
+Two branches are currently used: master and CityU. master branch contains the original codes to perform the above functions. CityU branch contains the codes to generate some new figures using few hundreds simulation results. 
+<br/>
+(Note:For information on the CityU branch, please visit its wiki page in sidebar.)
+
+
+
