@@ -24,8 +24,9 @@ This diagram depicts the flow of generating phylogenetic trees from NY data set.
   <img src="images/tree_flow.png" height="600">
 </p>
 We have collected 686 full-length influenza A/H3N2 HA sequences isolated between 1993 and 2005. Changes in net charge were
-estimated by summing the total number of positively charged amino acids minus the number of negatively charged amino acids. The reconstructed phylogenetic tree including inferred ancestral nodes were saved in the data source file [hm_h3n2_ny_dna_beast_1993.alltraits.nx.mcc.(time).trees](https://github.com/hy39/BindingAnal/tree/master/ParseTree/mat/Mparsetree/dat/ancestor_20130713/hm_h3n2_ny_dna_beast_1993.alltraits.nx.mcc.(time).trees).  
+estimated by summing the total number of positively charged amino acids minus the number of negatively charged amino acids. The reconstructed phylogenetic tree including inferred ancestral nodes were saved in the data source file [hm_h3n2_ny_dna_beast_1993.alltraits.nx.mcc.(time).trees](https://github.com/hy39/BindingAnal/tree/master/ParseTree/mat/Mparsetree/dat/ancestor_20130713/hm_h3n2_ny_dna_beast_1993.alltraits.nx.mcc.(time).trees).\  
 
+Following the above approach, we aim to reproduce the Figure 3. Phylogenetic analysis of cellular receptor binding avidity. (A) The maximum clade credibility (MCC) tree for the H3N2 viral isolates from New York State, with HA net charge values mapped onto all inferred internal nodes and all observed external nodes. Numbers next to the bracketed clades denote the #NGS group. (B) Viral net charge dynamics over time. Each point represents a node from (A) and is colored by whether it is classified as an internal trunk node (red circle), an internal non-trunk node (blue dot), or an external node (green x).\ 
 
 **Branches**\
 Two branches are currently used: master and CityU. master branch contains the original codes to perform the above functions. CityU branch contains the codes to generate some new figures using few hundreds simulation results. 
