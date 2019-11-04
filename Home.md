@@ -8,7 +8,7 @@ This document describes the system design and program flow in the BindingAnal pa
 3) plot viral phylogenies and binding avidity evolution using model simulated data \
 4) plot changes in the reproductive number across viral phylogenies using model simulated data \
 <br/>
-The functions and the corresponding subfolders are described in Fig1. Model simulated data was performed using another [antigenic_drift](https://github.com/jameshay218/antigenic_drift/) package.  
+The functions and the corresponding subfolders are described in Fig1. Model simulated data was performed using another [driftSim](https://github.com/jameshay218/driftSim/) package.  
 
 <p align="center">
   <img src="images/general_functions.png" height="600">
