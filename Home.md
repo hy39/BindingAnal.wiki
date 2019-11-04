@@ -12,7 +12,7 @@ The functions and the corresponding subfolders are described in Fig1. Model simu
 
 <p align="center">
   <img src="images/general_functions.png" height="600">
-  *Fig1, general functions of this package.*
+  _Fig1, general functions of this package. Boxes show directory names._
 </p>
 
 **Netcharge Comparison**\
